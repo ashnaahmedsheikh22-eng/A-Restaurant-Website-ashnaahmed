@@ -1,0 +1,498 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header{
+    background: rgb(171, 171, 171);
+    width: 100%;
+    height: 18vh;
+    display: flex;
+    box-shadow: 0 15px 15px rgba(0,0,0,0.2);
+    
+    z-index: 2;
+    align-items: center;
+}
+
+
+#search{
+    padding: 10px;
+    margin-left: 20px;
+    border: none;
+    outline: none;
+    width: 300px;
+    font-size: 18px;
+}
+#search:focus,
+#search:active {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+.search{
+    display: flex;
+    border-radius: 20px;
+    background-color: white;
+    margin-left: 22%;
+    width: fit-content;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    justify-content: center;
+}
+.search img{
+    width: 20px;
+    height: 20px;
+    margin: 10px;
+}
+.icon{
+    width: 50px;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    margin-left: 18%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+}
+.alone{
+    width: 100%;
+    display: flex;
+    color: #666666;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    height: 20vh;
+}
+#half{
+    width: 90%;
+    margin: 0 auto;
+    background-color: rgb(245, 245, 245);
+    height: 8vh;
+    color: #666666;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+}
+a{
+    color: white;
+    text-decoration: none;
+    transition: 0.2s;
+    border-bottom: 5px solid none;
+    padding-bottom: 37px;
+}
+a:hover{
+    border-bottom: 5px solid white;
+    padding-bottom: 37px;
+}
+header img{
+    width: 120px;
+}
+main{
+    width: 100%;
+    height: 82vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("shutterstock_1800999814_58e4fd5d-7ef4-45de-ad94-3328464f5070\ \(1\).webp");
+    background-size: cover;
+    
+}
+#menubtn{
+    background: linear-gradient(140deg,burlywood,rgb(153, 122, 122));
+    box-shadow: 15px 25px 25px rgba(0,0,0,0.1);
+    color: #e5e5e5;
+    font-size: 18px;
+    border: none;
+    padding: 15px 50px;
+    border-radius: 30px;
+    margin-top: 20px;
+    
+    
+}
+#menubtn:active{
+background: linear-gradient(30deg,burlywood,rgb(153, 122, 122));
+padding: 13px 48px;
+font-size: 16px;
+}
+main h1{
+    color: #fff;
+    font-size: 40px;
+}
+main h3{
+    color: #fff;
+}
+#menu{
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+    width: 90%;
+    margin: 0 auto;
+    overflow: hidden;
+    height: 55vh;
+    background: rgb(245, 245, 245);
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+#select{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    
+}
+
+.select1,.select2,.select3,.select4{
+    border: 2px solid #666666;
+    height: 200px;
+    width: 250px;
+    display: flex;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    padding: 10px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.select1 {
+  background:
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url("how-to-make-kimchi-259.png");
+  background-size: cover;
+  background-position: center;
+  transition: 0.4s ease;
+  position: relative;
+}
+.select2{
+    background:
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url("kare\ raisu.png");
+  background-size: cover;
+  background-position: center;
+  transition: 0.4s ease;
+  position: relative;
+}
+.select3{
+    background:
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url("CT-Cantonese-cuisine-maneatingplantla_3.png");
+  background-size: cover;
+  background-position: center;
+  transition: 0.4s ease;
+  position: relative;
+}
+.select4{
+    background:
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url("download.jfif");
+  background-size: cover;
+  background-position: center;
+  transition: 0.4s ease;
+  position: relative;
+}
+/* Blur effect */
+.select1:hover {
+  background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("how-to-make-kimchi-259.png");
+  background-size: cover;
+  background-position: center;
+}
+.select2:hover{
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("kare\ raisu.png");
+  background-size: cover;
+  background-position: center;
+}
+.select3:hover{
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("CT-Cantonese-cuisine-maneatingplantla_3.png");
+  background-size: cover;
+  background-position: center;
+}
+.select4:hover{
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("download.jfif");
+  background-size: cover;
+  background-position: center;
+}
+.select2 h1{
+    color: white;
+  opacity: 0;
+  transition: 0.4s ease;
+  position: absolute;
+}
+.select3 h1{
+    color: white;
+  opacity: 0;
+  transition: 0.4s ease;
+  position: absolute;
+}
+.select4 h1{
+    color: white;
+  opacity: 0;
+  transition: 0.4s ease;
+  position: absolute;
+}
+.select2:hover h1{
+    opacity: 1;
+}
+.select3:hover h1{
+    opacity: 1;
+}
+.select4:hover h1{
+    opacity: 1;
+}
+/* Text styling */
+.select1 h1 {
+  color: white;
+  opacity: 0;
+  transition: 0.4s ease;
+  position: absolute;
+}
+
+/* Show text on hover */
+.select1:hover h1 {
+  opacity: 1;
+  
+}
+
+#menu img{
+    width: 200px;
+    margin: 0 auto;
+    position: relative;
+}
+.dishes{
+    border: 2px solid rgb(206, 206, 206);
+    margin: 20px;
+    display: grid;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+    grid-template-columns: 1fr;
+    border-radius: 20px;
+    position: relative;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 20px;
+    height: 300px;
+    transition: 0.2s ease;
+    background-color: white;
+}
+    #menu #next{ /* Button color */
+    position: absolute;   /* Removes it from normal layout */
+    right: 10px;       
+    background-color: gray;   
+    height: 15%;   /* Moves it from the right side */
+    top: 1560px;  
+    box-shadow: 0px 0px 85px white,
+    0px 0px 85px white;             /* Moves it down from the top */
+    z-index: 2;
+    }  
+#menu #next:active{
+    padding: 0px;
+    
+}
+    .dishes.active{
+        box-shadow: 0px 45px 25px rgba(0,0,0,0.1);
+        transform: translateY(-20px);
+        
+    }
+#menu h3{
+    color: #666666;
+    font-size: 25px;
+    text-align: center;
+}
+#menu p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: brown;
+    text-align: center;
+    font-size: 20px;
+}
+#menu button{
+    color: white;
+    background-color: brown;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    transition: 0.5s;
+    padding: 10px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+}
+.dishes button:active{
+    padding: 8px;
+    font-size: 18px;
+    width: 96%;
+    margin: 0 auto;
+    border-radius: 8px;
+    box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+}
+footer{
+    width: 100%;
+    height: 70vh;
+   background:rgba(0, 0, 0, 0.15);
+}
+footer div{
+    background-color: rgba(0, 0, 0, 0.15);
+}
+footer hr{
+    background-color: #666666;
+    width: 95%;
+    margin: 0 auto;
+    height: 1px;
+}
+.cat{
+    height: 90%;
+    display: grid;
+    
+    grid-template-columns: 2fr 1fr 1fr;
+    background-color: white;
+}
+
+.query1,
+.query2,
+.query3{
+    text-align: left;
+    line-height: 50px;
+    padding: 40px;
+    color: #666666;
+    
+}
+footer h3{
+    padding: 0;
+}
+
+.why{
+    display: flex;
+    height: 50vh;
+    flex-direction: column;
+    align-items: center;
+    
+    background-color: #f7f7f7;
+}
+.three{
+    display: grid;
+    
+    width: 100%;
+    height: 20vh;
+    grid-template-columns: repeat(3,1fr);
+}
+.three div{
+    
+    border-radius: 10px;
+    box-shadow: 0px 15px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    margin: 20px 40px 20px 40px;
+    border: none;
+    color: #666666;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    transition: 0.3s ease;
+    background-color: white;
+    justify-content: center;
+}
+.three div:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+.why h1{
+    color: #666666;
+    margin: 50px 0px 20px 0px;
+
+}
+.why h5{
+    color: black;
+    margin: 0px 0px 50px 0px;
+    opacity: 0.7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.row{
+    display: grid;
+     
+     height: 60vh;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.row h1{
+    grid-column: span 3;
+    margin: 0 auto;
+    color: #666666;
+    padding: 50px 0px 20px 0px;
+}
+.row div{
+    border: 2px solid #e5e5e5;
+    height: 70%;
+    box-shadow: 0px 15px 25px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    transition: 0.3s ease;
+    gap: 5px;
+}
+.row div h5{
+    align-self: center;
+    justify-self: center;
+}
+.row div:hover{
+    transform: translateY(-8px);
+    box-shadow: 0px 15px -10px rgba(0,0,0,0.1);
+}
+.row img{
+    width: 60px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.row h4{
+    color: #666666;
+    text-align: center;
+}
+#btn{
+    grid-column: span 3;
+    padding: 15px 50px;
+    font-size: 18px;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(140deg,burlywood,rgb(153, 122, 122));
+    box-shadow: 15px 25px 25px rgba(0,0,0,0.1);
+    transition: 0.2s;
+    margin: 0 auto;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+#btn:active{
+    background: linear-gradient(30deg,burlywood,rgb(153, 122, 122));
+    padding: 14px 49px;
+}
+.alll{
+    display: grid;
+background: #ffffff;
+align-items: center;
+justify-content: center;
+    grid-template-columns: repeat(2,1fr);
+}
+.alll h6{
+padding: 10px 60px 10px 30px;
+opacity: 0.5;
+}
